@@ -1,0 +1,56 @@
+[
+    {
+        "id": "gva-s01",
+        "prompt": "Turn on the low beam headlights.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Exterior_Light_State",
+                "args": {
+                    "light_id": 1,
+                    "state_id": 1
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva-s02",
+        "prompt": "What's the temperature outside?",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Get_Outside_Temperature",
+                "args": {}
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva-s03",
+        "prompt": "Close the driver's side window entirely.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Open_Close_Window",
+                "args": {
+                    "window_id": 1,
+                    "action_id": 2,
+                    "percentage": 0
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva-s04",
+        "prompt": "Fold in both side mirrors.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Fold_Unfold_Mirrors",
+                "args": {
+                    "mirror_id": 3,
+                    "action_id": 1
+                }
+            }
+        ],
+        "category": ""
+    }
+]

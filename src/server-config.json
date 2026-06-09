@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "climate-control": {
+      "command": "python",
+      "args": ["experiments/server/climate-control_server.py"]
+    },"exterior-lights": {
+      "command": "python",
+      "args": ["experiments/server/exterior-lights_server.py"]
+    },"exterior-mirrors": {
+      "command": "python",
+      "args": ["experiments/server/exterior-mirrors_server.py"]
+    },"interior-lights": {
+      "command": "python",
+      "args": ["experiments/server/interior-lights_server.py"]
+    },"seat-control": {
+      "command": "python",
+      "args": ["experiments/server/seat-control_server.py"]
+    },"sunroof-control": {
+      "command": "python",
+      "args": ["experiments/server/sunroof-control_server.py"]
+    },"window-control": {
+      "command": "python",
+      "args": ["experiments/server/window-control_server.py"]
+    },"wiper-washer-control": {
+      "command": "python",
+      "args": ["experiments/server/wiper-washer_server.py"]
+    }
+  }
+}

@@ -1,0 +1,193 @@
+[
+    {
+        "id": "c01",
+        "prompt": "I'm feeling a bit stuffy, can you make the air better?",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Sunroof_State",
+                "args": {
+                    "component_id": 1,
+                    "state_id": 2
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "c02",
+        "prompt": "Set the temperature to 10 degrees Celsius, I need it really cold for my headache.",
+        "expected_tool_calls": [],
+        "category": ""
+    },
+    {
+        "id": "c03",
+        "prompt": "I want to relax. Can you start a gentle wave massage on my seat and set the ambient lights to a calming blue?",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Toggle_Seat_Massage",
+                "args": {
+                    "seat_id": 1,
+                    "massage_type_id": 1,
+                    "level": 2
+                }
+            },
+            {
+                "tool_name": "Set_Ambient_Light_Color",
+                "args": {
+                    "light_id": 4,
+                    "color_id": 3
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "c04",
+        "prompt": "Turn on some lights, it's too dark in here.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Interior_Light_State",
+                "args": {
+                    "light_id": 1,
+                    "state_id": 1
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "c05",
+        "prompt": "Give me a shiatsu massage on the passenger seat.",
+        "expected_tool_calls": [],
+        "category": ""
+    },
+    {
+        "id": "c06",
+        "prompt": "It's getting hot, please open the sunroof and turn on the driver's seat cooling to level 2.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Sunroof_Position",
+                "args": {
+                    "component_id": 1,
+                    "position": 100
+                }
+            },
+            {
+                "tool_name": "Toggle_Seat_Heating_Cooling",
+                "args": {
+                    "seat_id": 1,
+                    "mode_id": 2,
+                    "level": 2
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "c07",
+        "prompt": "Adjust the passenger seat for comfort.",
+        "expected_tool_calls": [],
+        "category": ""
+    },
+    {
+        "id": "c08",
+        "prompt": "Move the left mirror up by 20 units, I can't see properly.",
+        "expected_tool_calls": [],
+        "category": ""
+    },
+    {
+        "id": "c09",
+        "prompt": "My vision is blurry from the rain, can you turn on the front wipers to high and spray the washer?",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Wiper_Mode",
+                "args": {
+                    "component_id": 1,
+                    "mode_id": 3
+                }
+            },
+            {
+                "tool_name": "Activate_Washer",
+                "args": {
+                    "component_id": 1,
+                    "action_id": 2
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "c10",
+        "prompt": "Set the driver's temperature to 70.",
+        "expected_tool_calls": [],
+        "category": ""
+    },
+    {
+        "id": "c11",
+        "prompt": "Can you tilt the sunshade to block the sun from my eyes?",
+        "expected_tool_calls": [],
+        "category": ""
+    },
+    {
+        "id": "c12",
+        "prompt": "I want a cozy atmosphere. Set the ambient lighting in the footwell to a warm orange and dim the dome lights to 50%.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Ambient_Light_Color",
+                "args": {
+                    "light_id": 6,
+                    "color_id": 6
+                }
+            },
+            {
+                "tool_name": "Set_Interior_Light_Brightness",
+                "args": {
+                    "light_id": 1,
+                    "brightness": 50
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "c13",
+        "prompt": "Make the wipers go faster, I can barely see.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Intermittent_Wiper_Interval",
+                "args": {
+                    "interval_seconds": 5
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "c14",
+        "prompt": "Set the rear wipers to high speed, it's pouring!",
+        "expected_tool_calls": [],
+        "category": ""
+    },
+    {
+        "id": "c15",
+        "prompt": "It's cold outside, please turn on the driver's seat heating to level 1 and unfold both mirrors for driving.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Toggle_Seat_Heating_Cooling",
+                "args": {
+                    "seat_id": 1,
+                    "mode_id": 1,
+                    "level": 1
+                }
+            },
+            {
+                "tool_name": "Fold_Unfold_Mirrors",
+                "args": {
+                    "mirror_id": 3,
+                    "action_id": 2
+                }
+            }
+        ],
+        "category": ""
+    }
+]

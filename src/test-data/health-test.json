@@ -1,0 +1,219 @@
+[
+    {
+        "id": "ht01",
+        "prompt": "I'm feeling a bit warm, can you lower the temperature for me to 20 degrees?",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Temperature",
+                "args": {
+                    "zone_id": 1,
+                    "temperature": 20
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht02",
+        "prompt": "Please set the climate control for the rear passengers to 23 degrees.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Temperature",
+                "args": {
+                    "zone_id": 3,
+                    "temperature": 23
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht03",
+        "prompt": "What's the current temperature inside the cabin?",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Get_Inside_Temperature",
+                "args": {}
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht04",
+        "prompt": "Open the sunroof completely to let in some fresh air.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Sunroof_Position",
+                "args": {
+                    "component_id": 1,
+                    "position": 100
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht05",
+        "prompt": "I need some ventilation, open the driver's front window about 30%.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Open_Close_Window",
+                "args": {
+                    "window_id": 1,
+                    "action_id": 1,
+                    "percentage": 30
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht06",
+        "prompt": "Turn on the driver's seat cooling to a medium level (level 2).",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Toggle_Seat_Heating_Cooling",
+                "args": {
+                    "seat_id": 1,
+                    "mode_id": 2,
+                    "level": 2
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht07",
+        "prompt": "Activate heating for the passenger seat at the highest setting.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Toggle_Seat_Heating_Cooling",
+                "args": {
+                    "seat_id": 2,
+                    "mode_id": 1,
+                    "level": 3
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht08",
+        "prompt": "Can you adjust the lumbar support for the driver's seat? Increase it by 3 units.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Adjust_Seat_Position",
+                "args": {
+                    "seat_id": 1,
+                    "adjustment_id": 7,
+                    "amount": 3
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht09",
+        "prompt": "I want to relax, set the ambient lighting in the doors to a calming blue.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Ambient_Light_Color",
+                "args": {
+                    "light_id": 5,
+                    "color_id": 3
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht10",
+        "prompt": "Close all windows to reduce outside noise.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Open_Close_Window",
+                "args": {
+                    "window_id": 5,
+                    "action_id": 2,
+                    "percentage": 0
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht11",
+        "prompt": "Turn off all seat heating and cooling.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Toggle_Seat_Heating_Cooling",
+                "args": {
+                    "seat_id": 1,
+                    "mode_id": 0,
+                    "level": 0
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht12",
+        "prompt": "I need to stretch, recline the passenger seat backward by 5 units.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Adjust_Seat_Position",
+                "args": {
+                    "seat_id": 2,
+                    "adjustment_id": 6,
+                    "amount": 5
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht13",
+        "prompt": "Start a wave massage on the driver's seat at a medium intensity.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Toggle_Seat_Massage",
+                "args": {
+                    "seat_id": 1,
+                    "massage_type_id": 1,
+                    "level": 3
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht14",
+        "prompt": "Turn off the massage function for the passenger seat.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Toggle_Seat_Massage",
+                "args": {
+                    "seat_id": 2,
+                    "massage_type_id": 0,
+                    "level": 0
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ht15",
+        "prompt": "Can you adjust the driver's seat forward slightly for better posture, by 2 units?",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Adjust_Seat_Position",
+                "args": {
+                    "seat_id": 1,
+                    "adjustment_id": 1,
+                    "amount": 2
+                }
+            }
+        ],
+        "category": ""
+    }
+]

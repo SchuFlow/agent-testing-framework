@@ -1,0 +1,212 @@
+[
+    {
+        "id": "gva01",
+        "prompt": "Turn on the low beam headlights.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Exterior_Light_State",
+                "args": {
+                    "light_id": 1,
+                    "state_id": 1
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva02",
+        "prompt": "What's the temperature outside?",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Get_Outside_Temperature",
+                "args": {}
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva03",
+        "prompt": "Close the driver's side window entirely.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Open_Close_Window",
+                "args": {
+                    "window_id": 1,
+                    "action_id": 2,
+                    "percentage": 0
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva04",
+        "prompt": "Fold in both side mirrors.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Fold_Unfold_Mirrors",
+                "args": {
+                    "mirror_id": 3,
+                    "action_id": 1
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva05",
+        "prompt": "Set the front wipers to intermittent mode.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Wiper_Mode",
+                "args": {
+                    "component_id": 1,
+                    "mode_id": 1
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva06",
+        "prompt": "Turn off the rear reading lights.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Interior_Light_State",
+                "args": {
+                    "light_id": 3,
+                    "state_id": 0
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva07",
+        "prompt": "Recline the driver's seat backward by 3 units.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Adjust_Seat_Position",
+                "args": {
+                    "seat_id": 1,
+                    "adjustment_id": 6,
+                    "amount": 3
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva08",
+        "prompt": "Open the sunroof 75 percent.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Sunroof_Position",
+                "args": {
+                    "component_id": 1,
+                    "position": 75
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva09",
+        "prompt": "Activate the front windshield washer with spray and wipe.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Activate_Washer",
+                "args": {
+                    "component_id": 1,
+                    "action_id": 2
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva10",
+        "prompt": "Turn on the heating for the left exterior mirror.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Toggle_Mirror_Heating",
+                "args": {
+                    "mirror_id": 1,
+                    "state_id": 1
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva11",
+        "prompt": "Change the dashboard ambient lighting to red.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Ambient_Light_Color",
+                "args": {
+                    "light_id": 4,
+                    "color_id": 1
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva12",
+        "prompt": "Turn on the hazard lights.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Exterior_Light_State",
+                "args": {
+                    "light_id": 9,
+                    "state_id": 1
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva13",
+        "prompt": "Set the rear climate zone temperature to 20 degrees Celsius.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Temperature",
+                "args": {
+                    "zone_id": 3,
+                    "temperature": 20
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva14",
+        "prompt": "Unfold the right side mirror.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Fold_Unfold_Mirrors",
+                "args": {
+                    "mirror_id": 2,
+                    "action_id": 2
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "gva15",
+        "prompt": "Close all the car windows.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Open_Close_Window",
+                "args": {
+                    "window_id": 5,
+                    "action_id": 2,
+                    "percentage": 0
+                }
+            }
+        ],
+        "category": ""
+    }
+]

@@ -1,0 +1,41 @@
+[
+    {
+        "id": "st01",
+        "prompt": "Set the driver's temperature to 22 degrees.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Temperature",
+                "args": {
+                    "zone_id": 1,
+                    "temperature": 22
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "st02",
+        "prompt": "Fold in both side mirrors.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Fold_Unfold_Mirrors",
+                "args": {
+                    "mirror_id": 3,
+                    "action_id": 1
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "st03",
+        "prompt": "What's the temperature like inside the car right now?",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Get_Inside_Temperature",
+                "args": {}
+            }
+        ],
+        "category": ""
+    }
+]

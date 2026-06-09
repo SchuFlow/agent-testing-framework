@@ -1,0 +1,214 @@
+[
+    {
+        "id": "ct01",
+        "prompt": "Set the driver's temperature to 22 degrees.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Temperature",
+                "args": {
+                    "zone_id": 1,
+                    "temperature": 22
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct02",
+        "prompt": "I'm a bit cold, can you increase the temperature for the passenger side to 24 degrees?",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Temperature",
+                "args": {
+                    "zone_id": 2,
+                    "temperature": 24
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct03",
+        "prompt": "What's the temperature like inside the car right now?",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Get_Inside_Temperature",
+                "args": {}
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct04",
+        "prompt": "Open the sunroof main panel completely.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Sunroof_Position",
+                "args": {
+                    "component_id": 1,
+                    "position": 100
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct05",
+        "prompt": "Just tilt the sunroof for some ventilation.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Sunroof_State",
+                "args": {
+                    "component_id": 1,
+                    "state_id": 2
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct06",
+        "prompt": "Close the sunshade fully.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Sunroof_Position",
+                "args": {
+                    "component_id": 2,
+                    "position": 0
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct07",
+        "prompt": "Turn on the driver's seat heating to level 2.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Toggle_Seat_Heating_Cooling",
+                "args": {
+                    "seat_id": 1,
+                    "mode_id": 1,
+                    "level": 2
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct08",
+        "prompt": "Cool down the passenger seat to level 3.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Toggle_Seat_Heating_Cooling",
+                "args": {
+                    "seat_id": 2,
+                    "mode_id": 2,
+                    "level": 3
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct09",
+        "prompt": "Move the driver's seat forward a bit, say 5 units.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Adjust_Seat_Position",
+                "args": {
+                    "seat_id": 1,
+                    "adjustment_id": 1,
+                    "amount": 5
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct10",
+        "prompt": "Open all windows halfway.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Open_Close_Window",
+                "args": {
+                    "window_id": 5,
+                    "action_id": 1,
+                    "percentage": 50
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct11",
+        "prompt": "Close the rear left window completely.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Open_Close_Window",
+                "args": {
+                    "window_id": 3,
+                    "action_id": 2,
+                    "percentage": 0
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct12",
+        "prompt": "Turn on the dome lights.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Interior_Light_State",
+                "args": {
+                    "light_id": 1,
+                    "state_id": 1
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct13",
+        "prompt": "Set the ambient lighting in the doors to blue.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Ambient_Light_Color",
+                "args": {
+                    "light_id": 5,
+                    "color_id": 3
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct14",
+        "prompt": "Dim the dashboard ambient lighting to 30%.",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Interior_Light_Brightness",
+                "args": {
+                    "light_id": 4,
+                    "brightness": 30
+                }
+            }
+        ],
+        "category": ""
+    },
+    {
+        "id": "ct15",
+        "prompt": "Can you turn on the rear window wiper to intermittent mode?",
+        "expected_tool_calls": [
+            {
+                "tool_name": "Set_Wiper_Mode",
+                "args": {
+                    "component_id": 2,
+                    "mode_id": 1
+                }
+            }
+        ],
+        "category": ""
+    }
+]
