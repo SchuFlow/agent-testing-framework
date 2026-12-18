@@ -7,13 +7,28 @@ This document explains how to contribute to this project.
 By contributing you will agree that your contribution will be put under the same license as this repository.
 
 ## Table of Contents
-- [Contributor License Agreement (CLA)](#contributor-license-agreement-cla)
+- [Developer Certificate of Origin (DCO)](#developer-certificate-of-origin-dco)
 - [Communication](#communication)
 - [Contributions](#contributions)
 
-## Contributor License Agreement (CLA)#
+## Developer Certificate of Origin (DCO)
 
-Before you can contribute, you will need to sign our cla [Contributor License Agreement](https://github.com/mercedes-benz/foss/blob/master/cla/2022-04-25_MB_FOSS_CLA_MBTI.pdf) and send the signed CLA to <CLA-mbti@mercedes-benz.com>
+This project uses the [Developer Certificate of Origin (DCO)](https://developercertificate.org/) instead of a Contributor License Agreement.
+By signing off on a commit you certify that you wrote the contribution or otherwise have the right to submit it under the license of this repository.
+
+To sign off, add a `Signed-off-by` line to every commit message using your real name and email address:
+
+```
+Signed-off-by: Jane Doe <jane.doe@example.com>
+```
+
+Git adds this line for you when you commit with the `-s` flag:
+
+```sh
+git commit -s -m "Describe your change"
+```
+
+To sign off commits you already made, use `git commit --amend -s` for the latest commit or `git rebase --signoff` for several commits.
 
 
 ## Communication
